@@ -1,0 +1,129 @@
+╔════════════════════════════════════════════════════════════════╗
+║     Mass Unsubscribe for Gmail - Build Commands Quick Ref     ║
+╚════════════════════════════════════════════════════════════════╝
+
+📦 BUILD COMMANDS
+─────────────────────────────────────────────────────────────────
+
+npm run build
+  → Creates production-ready build in build/ folder
+  → Excludes development files (README, build scripts, etc.)
+  → Output: ~29 KB uncompressed
+  ✓ Use this before testing
+
+npm run zip
+  → Runs build + creates distribution ZIP file
+  → Output: mass-unsubscribe-gmail.zip (~12 KB)
+  ✓ Use this for Chrome Web Store submission or sharing
+
+npm run clean
+  → Removes build/ folder and ZIP file
+  → Cleans up all build artifacts
+  ✓ Use this before fresh builds
+
+npm run test
+  → Builds and shows success message
+  → Quick verification that build works
+  ✓ Use this for quick checks
+
+─────────────────────────────────────────────────────────────────
+🧪 TESTING WORKFLOW
+─────────────────────────────────────────────────────────────────
+
+1. npm run build
+2. Open chrome://extensions/
+3. Enable "Developer mode"
+4. Click "Load unpacked"
+5. Select build/ folder
+6. Test extension functionality
+
+─────────────────────────────────────────────────────────────────
+🚀 DEPLOYMENT WORKFLOW
+─────────────────────────────────────────────────────────────────
+
+1. Update version in manifest.json
+2. npm run clean
+3. npm run zip
+4. Test the ZIP file (extract and load)
+5. Submit to Chrome Web Store
+
+─────────────────────────────────────────────────────────────────
+🔍 DEBUGGING
+─────────────────────────────────────────────────────────────────
+
+Popup:     Right-click extension icon → Inspect popup
+Sidepanel: Open sidepanel → Right-click → Inspect
+Content:   Gmail page → F12 → Console
+Background: chrome://extensions/ → Service worker link
+
+─────────────────────────────────────────────────────────────────
+📂 BUILD OUTPUT
+─────────────────────────────────────────────────────────────────
+
+build/
+├── manifest.json       Extension configuration
+├── popup.*            Extension icon popup (HTML/CSS/JS)
+├── sidepanel.*        Main interface (HTML/CSS/JS)
+├── content.js         Gmail integration script
+├── background.js      Service worker
+└── icons/            Extension icons (3 sizes)
+
+Includes: ✓ All runtime files
+Excludes: ✗ README, docs, build scripts, node_modules
+
+─────────────────────────────────────────────────────────────────
+💡 TIPS
+─────────────────────────────────────────────────────────────────
+
+• Always build before testing changes
+• Use npm run clean if build seems corrupted
+• Check build/ contents to verify files
+• ZIP file should be ~12 KB (if much larger, check contents)
+• Test both uncompressed and ZIP versions
+• Version number must be updated before each release
+
+─────────────────────────────────────────────────────────────────
+🐛 TROUBLESHOOTING
+─────────────────────────────────────────────────────────────────
+
+Build fails?
+  → Check all source files exist
+  → Run: npm run clean && npm run build
+
+Changes not showing?
+  → Rebuild: npm run build
+  → Reload extension in chrome://extensions/
+
+ZIP command not found? (Windows)
+  → Use 7-Zip or PowerShell Compress-Archive
+  → See BUILD_GUIDE.md for details
+
+Extension won't load?
+  → Check build/manifest.json is valid
+  → Verify all files copied to build/
+  → Check Chrome console for errors
+
+─────────────────────────────────────────────────────────────────
+📚 DOCUMENTATION
+─────────────────────────────────────────────────────────────────
+
+README.md       Complete extension documentation
+BUILD_GUIDE.md  Detailed build & deployment guide
+QUICKSTART.html Visual installation instructions
+
+─────────────────────────────────────────────────────────────────
+✨ QUICK START
+─────────────────────────────────────────────────────────────────
+
+$ npm run build
+  🚀 Building Mass Unsubscribe for Gmail...
+  ✓ Build complete!
+  📂 Output: ./build/
+
+$ npm run zip
+  Creating mass-unsubscribe-gmail.zip
+  ✓ Done!
+
+Load build/ folder in Chrome and test! 🎉
+
+═════════════════════════════════════════════════════════════════

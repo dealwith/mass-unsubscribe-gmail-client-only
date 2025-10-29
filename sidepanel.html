@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>Mass Unsubscribe</h2>
+      <div id="userInfo" class="user-info hidden">
+        <span id="userEmail"></span>
+      </div>
+    </div>
+    
+    <div id="loadingState" class="loading-state">
+      <div class="spinner"></div>
+      <p>Scanning your inbox...</p>
+      <small>This may take a few moments</small>
+    </div>
+    
+    <div id="notGmail" class="not-gmail hidden">
+      <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+        <circle cx="40" cy="40" r="35" stroke="#fbbc04" stroke-width="3" fill="none"/>
+        <path d="M40 25V45" stroke="#fbbc04" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="40" cy="53" r="2" fill="#fbbc04"/>
+      </svg>
+      <h3>Not on Gmail</h3>
+      <p>Please open Gmail to use this extension</p>
+      <button id="openGmailBtn" class="button-primary">Open Gmail</button>
+    </div>
+    
+    <div id="mainContent" class="hidden">
+      <div class="stats">
+        <div class="stat-item">
+          <span class="stat-value" id="totalCount">0</span>
+          <span class="stat-label">Subscriptions</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value" id="selectedCount">0</span>
+          <span class="stat-label">Selected</span>
+        </div>
+      </div>
+      
+      <div class="controls">
+        <button id="selectAll" class="button-secondary">Select All</button>
+        <button id="deselectAll" class="button-secondary">Deselect All</button>
+        <button id="refreshBtn" class="button-secondary">🔄 Refresh</button>
+      </div>
+      
+      <div id="subscriptionList" class="subscription-list"></div>
+      
+      <div class="action-bar">
+        <button id="unsubscribeBtn" class="button-primary" disabled>
+          Unsubscribe Selected
+        </button>
+      </div>
+    </div>
+    
+    <div id="processingState" class="processing-state hidden">
+      <div class="progress-container">
+        <div class="progress-bar">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+        <p id="progressText">Processing...</p>
+      </div>
+      <div id="processingResults" class="processing-results"></div>
+    </div>
+  </div>
+  
+  <div id="confirmModal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Confirm Unsubscribe</h3>
+      <p id="confirmText">Are you sure you want to unsubscribe from <strong id="confirmCount">0</strong> sender(s)?</p>
+      <div class="modal-options">
+        <label>
+          <input type="checkbox" id="deleteEmails">
+          Also delete all emails from these senders
+        </label>
+      </div>
+      <div class="modal-actions">
+        <button id="confirmCancel" class="button-secondary">Cancel</button>
+        <button id="confirmUnsubscribe" class="button-danger">Unsubscribe</button>
+      </div>
+    </div>
+  </div>
+  
+  <script src="sidepanel.js"></script>
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mass Unsubscribe for Gmail - Quick Start</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+    
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+    }
+    
+    .header {
+      background: linear-gradient(135deg, #4285F4 0%, #3367D6 100%);
+      color: white;
+      padding: 60px 40px;
+      text-align: center;
+    }
+    
+    .header h1 {
+      font-size: 36px;
+      margin-bottom: 16px;
+    }
+    
+    .header p {
+      font-size: 18px;
+      opacity: 0.95;
+    }
+    
+    .content {
+      padding: 40px;
+    }
+    
+    .step {
+      margin-bottom: 40px;
+      padding: 24px;
+      background: #f8f9fa;
+      border-radius: 12px;
+      border-left: 4px solid #4285F4;
+    }
+    
+    .step h2 {
+      color: #4285F4;
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+    
+    .step p {
+      font-size: 16px;
+      color: #5f6368;
+      margin-bottom: 12px;
+    }
+    
+    .step ol {
+      margin-left: 20px;
+      color: #5f6368;
+    }
+    
+    .step li {
+      margin: 8px 0;
+      font-size: 15px;
+    }
+    
+    .step code {
+      background: #e8eaed;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: 'Courier New', monospace;
+      font-size: 14px;
+    }
+    
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin: 40px 0;
+    }
+    
+    .feature {
+      text-align: center;
+      padding: 20px;
+      background: #f8f9fa;
+      border-radius: 8px;
+    }
+    
+    .feature-icon {
+      font-size: 48px;
+      margin-bottom: 12px;
+    }
+    
+    .feature h3 {
+      font-size: 16px;
+      color: #202124;
+      margin-bottom: 8px;
+    }
+    
+    .feature p {
+      font-size: 14px;
+      color: #5f6368;
+    }
+    
+    .warning {
+      background: #fff3cd;
+      border-left: 4px solid #ffc107;
+      padding: 16px;
+      border-radius: 8px;
+      margin: 24px 0;
+    }
+    
+    .warning strong {
+      color: #856404;
+    }
+    
+    .warning p {
+      color: #856404;
+      margin-top: 8px;
+    }
+    
+    .footer {
+      text-align: center;
+      padding: 40px;
+      background: #f8f9fa;
+      border-top: 1px solid #e8eaed;
+    }
+    
+    .footer p {
+      color: #5f6368;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🚀 Mass Unsubscribe for Gmail</h1>
+      <p>Clean your inbox in seconds - Unsubscribe from bulk emails with one click</p>
+    </div>
+    
+    <div class="content">
+      <div class="features">
+        <div class="feature">
+          <div class="feature-icon">⚡</div>
+          <h3>Lightning Fast</h3>
+          <p>Scan and unsubscribe in seconds</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🔒</div>
+          <h3>100% Private</h3>
+          <p>All processing happens locally</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">✨</div>
+          <h3>Easy to Use</h3>
+          <p>Simple 3-step process</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🎯</div>
+          <h3>Bulk Actions</h3>
+          <p>Unsubscribe from multiple senders</p>
+        </div>
+      </div>
+      
+      <div class="step">
+        <h2>Step 1: Install the Extension</h2>
+        <p>Load the extension in Chrome Developer mode:</p>
+        <ol>
+          <li>Open Chrome and navigate to <code>chrome://extensions/</code></li>
+          <li>Enable "Developer mode" (toggle in the top-right corner)</li>
+          <li>Click "Load unpacked" button</li>
+          <li>Select the <code>mass-unsubscribe-gmail</code> folder</li>
+          <li>The extension icon will appear in your Chrome toolbar</li>
+        </ol>
+      </div>
+      
+      <div class="step">
+        <h2>Step 2: Open Gmail</h2>
+        <p>Use the extension to navigate to Gmail:</p>
+        <ol>
+          <li>Click the extension icon in your Chrome toolbar</li>
+          <li>Click the "Open in Gmail" button</li>
+          <li>The sidebar will automatically open on the right side</li>
+        </ol>
+      </div>
+      
+      <div class="step">
+        <h2>Step 3: Scan & Unsubscribe</h2>
+        <p>Let the extension find and remove unwanted subscriptions:</p>
+        <ol>
+          <li>Wait for the extension to scan your inbox (a few seconds)</li>
+          <li>Review the list of detected subscriptions</li>
+          <li>Check the boxes next to senders you want to unsubscribe from</li>
+          <li>Click "Unsubscribe Selected" button</li>
+          <li>Confirm your selection</li>
+          <li>Optionally choose to delete existing emails</li>
+          <li>Watch as the extension processes your requests</li>
+        </ol>
+      </div>
+      
+      <div class="warning">
+        <strong>⚠️ Important Note:</strong>
+        <p>This is an MVP (Minimum Viable Product) version. The extension will open unsubscribe links in new tabs, which may require manual confirmation. Always verify unsubscribe actions before confirming.</p>
+      </div>
+      
+      <div class="step">
+        <h2>Tips for Best Results</h2>
+        <ul>
+          <li>Navigate to your Gmail "Promotions" tab for more subscriptions</li>
+          <li>Use the "Refresh" button to scan again after clearing emails</li>
+          <li>Be patient - scanning may take a few seconds</li>
+          <li>Review the list carefully before unsubscribing</li>
+          <li>Some unsubscribe links require manual verification</li>
+        </ul>
+      </div>
+      
+      <div class="step">
+        <h2>Troubleshooting</h2>
+        <p><strong>No subscriptions found?</strong></p>
+        <ul>
+          <li>Make sure you're in your inbox or promotions folder</li>
+          <li>Try scrolling down to load more emails</li>
+          <li>Some senders don't include unsubscribe links</li>
+        </ul>
+        
+        <p style="margin-top: 16px;"><strong>Extension not working?</strong></p>
+        <ul>
+          <li>Refresh the Gmail page</li>
+          <li>Check if the extension is enabled in <code>chrome://extensions/</code></li>
+          <li>Make sure you're on mail.google.com</li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer">
+      <p>Made with ❤️ for a cleaner inbox</p>
+      <p style="margin-top: 8px;">Open source • Privacy-first • No data collection</p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "mass-unsubscribe-gmail",
+  "version": "1.0.0",
+  "description": "Chrome extension to mass unsubscribe from Gmail newsletters",
+  "scripts": {
+    "build": "node build.js",
+    "zip": "npm run build && cd build && zip -r ../mass-unsubscribe-gmail.zip . && cd .. && echo 'Created mass-unsubscribe-gmail.zip'",
+    "clean": "rm -rf build mass-unsubscribe-gmail.zip",
+    "test": "npm run build && echo 'Build successful! Load the build folder in Chrome.'"
+  },
+  "keywords": [
+    "gmail",
+    "unsubscribe",
+    "chrome-extension",
+    "email",
+    "productivity"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {}
+}
